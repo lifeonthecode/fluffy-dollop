@@ -39,6 +39,10 @@ body {
   font-family:  "Inter", sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 @layer components {
   .overlay-backdrop {
     @apply fixed inset-0 bg-foreground/40 backdrop-blur-sm z-40;

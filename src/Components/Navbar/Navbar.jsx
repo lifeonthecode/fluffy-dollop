@@ -1,6 +1,7 @@
 import { Heart, Search, ShoppingBag } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useCart } from '../../context/CartProvider';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
     const { setIsCartOpen, items, setIsSearchOpen } = useCart();
@@ -8,13 +9,13 @@ const Navbar = () => {
         <nav className='sticky top-0 z-30 bg-background/80 backdrop-blur-md border-b border-border'>
             <div className="container mx-auto flex items-center justify-between h-16 px-4">
                 <div className="sm:flex items-center gap-6 hidden">
-                    <span className='text-sm font-body tracking-wider uppercase text-muted-foreground '>
+                    <a href="#product" className='text-sm font-body tracking-wider uppercase text-muted-foreground'>
                         shop
-                    </span>
+                    </a>
                 </div>
-                <h1 className="font-display text-2xl font-semibold tracking-wide text-foreground">
+                <Link to={'/'} className="font-display text-2xl font-semibold tracking-wide text-foreground">
                     E-SHOP
-                </h1>
+                </Link>
 
                 <div className="flex items-center gap-5">
                     <button

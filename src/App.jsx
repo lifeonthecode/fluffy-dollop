@@ -19,7 +19,7 @@ function App() {
 
           <Routes>
             <Route index element={<Index />} />
-            <Route index element={<NotFound />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
 
           {/* FOOTER  */}
